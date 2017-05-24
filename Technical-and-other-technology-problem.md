@@ -1,1 +1,3 @@
-Welcome to the Atabat wiki!
+Difference between DateTime and DateTime2 DataType
+
+http://sqlhints.com/2011/09/17/difference-between-datetime-and-datetime2-datatype/
