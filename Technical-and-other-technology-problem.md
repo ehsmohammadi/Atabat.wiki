@@ -5,3 +5,7 @@ http://sqlhints.com/2011/09/17/difference-between-datetime-and-datetime2-datatyp
 **Entity Frame work tutorial**
 
 http://www.entityframeworktutorial.net/
+
+**Fluent migrator Docs**
+
+https://github.com/fluentmigrator/fluentmigrator/wiki/Fluent-Interface
